@@ -1,42 +1,42 @@
 # How each Netflix title was matched. Wrong or missing? Add it to netflix_overrides.json.
-2026-11-22 Films  1 Guarding Stars                             tt6611324   2026, IMDb rank 5
-2026-11-22 TV     1 Black Doves                                tt27995113  2024, IMDb rank 15
-2026-11-22 Films  2 Russell Brand: Open Secret                 tt50969289  2026, IMDb rank 971
-2026-11-22 TV     2 The Body                                   tt8014982   2026, IMDb rank 2
-2026-11-22 Films  3 Dr. Seuss' The Grinch                      -           NO MATCH on IMDb: add an override
-2026-11-22 TV     3 Countdown To Murder                        tt3263968   2013, IMDb rank 9988
-2026-11-22 Films  4 Heartland                                  tt38213251  2026, IMDb rank 14 (beat tt3920890 2016, rank 33287)
-2026-11-22 TV     4 Black Doves                                tt27995113  2024, IMDb rank 15; already in the row, left out
-2026-11-22 Films  5 Steps                                      tt14413964  2026, IMDb rank 12 (beat tt4340726 2021, rank 43213)
-2026-11-22 TV     5 Taken: Natalee Holloway                    tt43681696  2026, IMDb rank 2420
-2026-11-22 Films  6 How the Grinch Stole Christmas             tt0170016   2000, IMDb rank 319 (beat tt0060345 1966, rank 2443)
-2026-11-22 TV     6 The Law of Beasts                          -           NO MATCH on IMDb: add an override
-2026-11-22 Films  7 The Christmas Switch                       tt39313557  2026, IMDb rank 145 (beat tt3786326 2014, rank 25045)
-2026-11-22 TV     7 Danny Go!                                  tt13158394  2020, IMDb rank 27836
-2026-11-22 Films  8 Nativity!                                  tt1242447   2009, IMDb rank 1857
-2026-11-22 TV     8 Raw                                        tt1233560   2008, IMDb rank 56957
-2026-11-22 Films  9 That Christmas                             tt14855468  2024, IMDb rank 1947
-2026-11-22 TV     9 Ms. Rachel                                 tt35406274  2025, IMDb rank 20354
-2026-11-22 Films 10 Never Surrender                            tt39370926  2026, IMDb rank 109 (beat tt1307989 2009, rank 25022)
-2026-11-22 TV    10 Doozie's Doghouse                          tt47596905  2026, IMDb rank 8466
-popular (English)     KPop Demon Hunters                         tt14205554  2025, IMDb rank 1111
-popular (English)     Red Notice                                 tt7991608   2021, IMDb rank 2325
-popular (English)     Carry-On                                   tt21382296  2024, IMDb rank 1804
-popular (English)     Don't Look Up                              tt11286314  2021, IMDb rank 781
-popular (English)     The Adam Project                           tt2463208   2022, IMDb rank 1524
-popular (English)     Bird Box                                   tt2737304   2018, IMDb rank 2649
-popular (English)     Back in Action                             tt21191806  2025, IMDb rank 3997
-popular (English)     Swapped                                    tt29552248  2026, IMDb rank 1462 (beat tt19871860 2020, rank 435847)
-popular (English)     Leave the World Behind                     tt12747748  2023, IMDb rank 233
-popular (English)     War Machine                                tt15940132  2026, IMDb rank 471
-popular (Non-English) Troll                                      tt11116912  2022, IMDb rank 10697
-popular (Non-English) Under Paris                                tt13964390  2024, IMDb rank 15107
-popular (Non-English) Society of the Snow                        tt16277242  2023, IMDb rank 2129
-popular (Non-English) Exterritorial                              tt30876483  2025, IMDb rank 12353
-popular (Non-English) The Great Flood                            tt29927663  2025, IMDb rank 5846
-popular (Non-English) Nowhere                                    tt15789472  2023, IMDb rank 7177
-popular (Non-English) The Platform                               tt8228288   2019, IMDb rank 2683 (beat tt9861264 2025, rank 325267)
+2026-11-29 Films  1 Dr. Seuss' The Grinch                      -           NO MATCH on IMDb: add an override
+2026-11-29 TV     1 The Trials of Karen Read                   tt33004920  2026, IMDb rank 318
+2026-11-29 Films  2 Guarding Stars                             tt6611324   2026, IMDb rank 11
+2026-11-29 TV     2 From                                       tt9813792   2022, IMDb rank 14
+2026-11-29 Films  3 The Mosquito Bowl                          tt36413910  2026, IMDb rank 7
+2026-11-29 TV     3 Black Doves                                tt27995113  2024, IMDb rank 32
+2026-11-29 Films  4 Tyson Fury                                 tt50307351  2026, IMDb rank 795
+2026-11-29 TV     4 The Body                                   tt8014982   2026, IMDb rank 4
+2026-11-29 Films  5 Steps                                      tt14413964  2026, IMDb rank 20 (beat tt4340726 2021, rank 38223)
+2026-11-29 TV     5 Salish's 12 Games of Christmas             tt50366235  2026, IMDb rank 1732
+2026-11-29 Films  6 How the Grinch Stole Christmas             tt0170016   2000, IMDb rank 135 (beat tt0060345 1966, rank 1176)
+2026-11-29 TV     6 Danny Go!                                  tt13158394  2020, IMDb rank 24254
+2026-11-29 Films  7 Sahara                                     tt0318649   2005, IMDb rank 721 (beat tt0036323 1943, rank 15437)
+2026-11-29 TV     7 WWE Survivor Series                        tt15301916  2021, IMDb rank 150919 (beat tt13034806 2020, rank 155561)
+2026-11-29 Films  8 That Christmas                             tt14855468  2024, IMDb rank 880
+2026-11-29 TV     8 The Hunting Wives                          tt31038430  2025, IMDb rank 6
+2026-11-29 Films  9 Tower Heist                                tt0471042   2011, IMDb rank 621
+2026-11-29 TV     9 Countdown To Murder                        tt3263968   2013, IMDb rank 19559
+2026-11-29 Films 10 Rob Lowe: The Outsider                     tt47597255  2026, IMDb rank 865
+2026-11-29 TV    10 Raw                                        tt1233560   2008, IMDb rank 60862
+popular (English)     KPop Demon Hunters                         tt14205554  2025, IMDb rank 805
+popular (English)     Red Notice                                 tt7991608   2021, IMDb rank 2305
+popular (English)     Carry-On                                   tt21382296  2024, IMDb rank 1541
+popular (English)     Don't Look Up                              tt11286314  2021, IMDb rank 1032
+popular (English)     The Adam Project                           tt2463208   2022, IMDb rank 1984
+popular (English)     Bird Box                                   tt2737304   2018, IMDb rank 2979
+popular (English)     Back in Action                             tt21191806  2025, IMDb rank 3644
+popular (English)     Swapped                                    tt29552248  2026, IMDb rank 1655 (beat tt19871860 2020, rank 412556)
+popular (English)     Leave the World Behind                     tt12747748  2023, IMDb rank 415
+popular (English)     War Machine                                tt15940132  2026, IMDb rank 431
+popular (Non-English) Troll                                      tt11116912  2022, IMDb rank 11925
+popular (Non-English) Under Paris                                tt13964390  2024, IMDb rank 16021
+popular (Non-English) Society of the Snow                        tt16277242  2023, IMDb rank 2294
+popular (Non-English) Exterritorial                              tt30876483  2025, IMDb rank 29991
+popular (Non-English) The Great Flood                            tt29927663  2025, IMDb rank 6212
+popular (Non-English) Nowhere                                    tt15789472  2023, IMDb rank 9323
+popular (Non-English) The Platform                               tt8228288   2019, IMDb rank 2909 (beat tt9861264 2025, rank 299277)
 popular (Non-English) Counterattack                              tt23648788  override
-popular (Non-English) Ad Vitam                                   tt32138452  2025, IMDb rank 31724
-popular (Non-English) Brick                                      tt31806049  2025, IMDb rank 8981
-week 2026-11-22: 9 films, 8 shows, 20 most popular films
+popular (Non-English) Ad Vitam                                   tt32138452  2025, IMDb rank 33505
+popular (Non-English) Brick                                      tt31806049  2025, IMDb rank 6343
+week 2026-11-29: 9 films, 10 shows, 20 most popular films
